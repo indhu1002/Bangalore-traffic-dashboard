@@ -1,0 +1,52 @@
+date,time,hour,area,congestion_level,travel_time_min,rainfall_mm,day_type
+2024-01-01,08:00,8,Silk Board,9,45,0,Weekday
+2024-01-01,09:00,9,Silk Board,10,60,0,Weekday
+2024-01-01,10:00,10,Silk Board,7,35,0,Weekday
+2024-01-01,17:00,17,Silk Board,10,65,0,Weekday
+2024-01-01,18:00,18,Silk Board,9,55,0,Weekday
+2024-01-01,08:00,8,KR Puram,8,40,0,Weekday
+2024-01-01,09:00,9,KR Puram,9,50,0,Weekday
+2024-01-01,17:00,17,KR Puram,9,55,0,Weekday
+2024-01-01,18:00,18,KR Puram,8,48,0,Weekday
+2024-01-01,08:00,8,Hebbal,7,38,0,Weekday
+2024-01-01,09:00,9,Hebbal,9,52,0,Weekday
+2024-01-01,17:00,17,Hebbal,8,45,0,Weekday
+2024-01-01,08:00,8,MG Road,6,30,0,Weekday
+2024-01-01,09:00,9,MG Road,8,42,0,Weekday
+2024-01-01,17:00,17,MG Road,9,50,0,Weekday
+2024-01-01,08:00,8,Whitefield,7,40,0,Weekday
+2024-01-01,09:00,9,Whitefield,8,45,0,Weekday
+2024-01-01,17:00,17,Whitefield,9,55,0,Weekday
+2024-01-02,08:00,8,Silk Board,5,25,15,Weekend
+2024-01-02,12:00,12,Silk Board,4,20,20,Weekend
+2024-01-02,17:00,17,Silk Board,6,30,15,Weekend
+2024-01-02,08:00,8,KR Puram,4,22,15,Weekend
+2024-01-02,12:00,12,KR Puram,3,18,20,Weekend
+2024-01-03,08:00,8,Silk Board,9,48,8,Weekday
+2024-01-03,09:00,9,Silk Board,10,62,8,Weekday
+2024-01-03,17:00,17,Silk Board,10,68,8,Weekday
+2024-01-03,08:00,8,Hebbal,8,42,8,Weekday
+2024-01-03,09:00,9,Hebbal,9,55,8,Weekday
+2024-01-03,17:00,17,Hebbal,9,58,8,Weekday
+2024-01-04,08:00,8,MG Road,8,40,25,Weekday
+2024-01-04,09:00,9,MG Road,10,65,25,Weekday
+2024-01-04,17:00,17,MG Road,10,70,25,Weekday
+2024-01-04,08:00,8,Whitefield,9,50,25,Weekday
+2024-01-04,09:00,9,Whitefield,10,60,25,Weekday
+2024-01-04,11:00,11,Silk Board,5,28,0,Weekday
+2024-01-04,14:00,14,Silk Board,4,22,0,Weekday
+2024-01-04,16:00,16,KR Puram,6,32,0,Weekday
+2024-01-05,08:00,8,Silk Board,9,46,0,Weekday
+2024-01-05,09:00,9,Silk Board,10,61,0,Weekday
+2024-01-05,17:00,17,Silk Board,10,66,0,Weekday
+2024-01-05,08:00,8,KR Puram,8,41,0,Weekday
+2024-01-05,17:00,17,KR Puram,9,53,0,Weekday
+2024-01-06,08:00,8,Hebbal,6,32,0,Weekend
+2024-01-06,12:00,12,Hebbal,5,28,0,Weekend
+2024-01-06,08:00,8,MG Road,5,26,0,Weekend
+2024-01-06,15:00,15,MG Road,6,30,0,Weekend
+2024-01-07,08:00,8,Silk Board,9,47,12,Weekday
+2024-01-07,09:00,9,Silk Board,10,63,12,Weekday
+2024-01-07,17:00,17,Silk Board,10,69,12,Weekday
+2024-01-07,08:00,8,Whitefield,8,44,12,Weekday
+2024-01-07,17:00,17,Whitefield,9,56,12,Weekday
